@@ -1,0 +1,10 @@
+# Core functionality - changes here should be rare!
+/src/app.py @devagents-os
+/src/backend/database.py @devagents-os
+/src/backend/routers/auth.py @devagents-os
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @devagents-os
+
+# Contact details for Mergington High IT Club!
+* @devagents-os
